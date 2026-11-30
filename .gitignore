@@ -1,0 +1,31 @@
+<<<<<<< Updated upstream
+=======
+# Python & Virtual Environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data (Ignore all Data Files but Keep the Folders)
+data/raw*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+*.wal
+
+# DuckDB temporary processing files
+data/duckdb_temp/
+
+# IDEs 
+.vscode/
+>>>>>>> Stashed changes
